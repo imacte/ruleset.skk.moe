@@ -2,7 +2,7 @@
   "schema_version": 1,
   "upstream": "Minorescu/Surge",
   "branch": "master",
-  "upstream_commit": "79096c7cb9369f2b4ac59a36e9ffef7e92605f0c",
+  "upstream_commit": "de02a0ab4cc6190280e008c27a630128da526920",
   "mode": "source-sync-preserving-owner-workflows",
-  "checked_at": "2026-12-04T20:44:16.566Z"
+  "checked_at": "2026-12-05T07:37:06.588Z"
 }
